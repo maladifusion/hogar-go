@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Resumen Cliente - Hogar GO!",
+  "version": "1.0",
+  "description": "Muestra resumen del cliente Vicidial con servicios contratados y copia al portapapeles.",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Ver resumen del cliente"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+U",
+        "mac": "Command+Shift+U"
+      },
+      "description": "Ver resumen del cliente Vicidial"
+    }
+  }
+}
